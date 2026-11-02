@@ -1,0 +1,71 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>CareerPilot Autofill</title>
+    <style>
+      body {
+        font: 13px/1.45 system-ui, sans-serif;
+        margin: 0;
+        padding: 14px;
+        width: 300px;
+        color: #0f172a;
+      }
+      h1 {
+        font-size: 14px;
+        margin: 0 0 8px;
+      }
+      p {
+        margin: 0 0 8px;
+        color: #475569;
+      }
+      .status {
+        background: #f1f5f9;
+        border-radius: 8px;
+        padding: 10px;
+        margin-top: 8px;
+      }
+      button {
+        width: 100%;
+        margin-top: 10px;
+        border: 0;
+        border-radius: 8px;
+        padding: 10px 12px;
+        background: #1d4ed8;
+        color: #fff;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      button:disabled {
+        opacity: 0.6;
+        cursor: default;
+      }
+      a {
+        color: #1d4ed8;
+      }
+      ol {
+        margin: 8px 0 0;
+        padding-left: 18px;
+        color: #475569;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>CareerPilot Autofill</h1>
+    <p>
+      On job pages, an in-page <strong>Autofill</strong> card appears when Apply / a form is detected. This toolbar is a
+      fallback.
+    </p>
+    <div class="status" id="status">Loading…</div>
+    <button type="button" id="fillBtn">Fill this tab now</button>
+    <ol>
+      <li>CareerPilot → Job Matches → <strong>Apply</strong> → confirm fields</li>
+      <li>On the job site, use the dark <strong>Autofill</strong> card (or this button)</li>
+      <li>Review fields, then submit on the site yourself</li>
+    </ol>
+    <p style="margin-top: 10px">
+      <a href="http://localhost:5173/" target="_blank" rel="noreferrer">Open CareerPilot</a>
+    </p>
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,179 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    @apply antialiased font-sans;
+    background-color: #faf8ff;
+    color: #131b2e;
+    overscroll-behavior: none;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #c2c6d6;
+    border-radius: 9999px;
+  }
+}
+
+@layer components {
+  .material-symbols-outlined {
+    font-family: "Material Symbols Outlined";
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  }
+
+  .institutional-border {
+    border: 1px solid #c2c6d6;
+  }
+
+  .institutional-panel {
+    border-radius: 1rem;
+    border: 1px solid rgba(194, 198, 214, 0.7);
+    background: #ffffff;
+    box-shadow: 0 1px 3px 0 rgba(15, 23, 42, 0.04), 0 1px 2px -1px rgba(15, 23, 42, 0.02);
+  }
+
+  .label-caps {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: #424754;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-2.5 text-[13px] font-semibold transition-all active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
+    background: #0058be;
+    color: #ffffff;
+    box-shadow: 0 1px 3px 0 rgba(15, 23, 42, 0.04);
+  }
+
+  .btn-primary:hover {
+    background: #2170e4;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-2.5 text-[13px] font-semibold transition-all active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
+    border: 1px solid #c2c6d6;
+    background: #ffffff;
+    color: #131b2e;
+  }
+
+  .btn-secondary:hover {
+    background: #f2f3ff;
+  }
+
+  .btn-ai {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-2.5 text-[13px] font-semibold transition-all active:scale-[0.98];
+    background: #6b38d4;
+    color: #ffffff;
+    box-shadow: 0 0 12px 0 rgba(139, 92, 246, 0.15);
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 text-[14px] transition-all focus:outline-none;
+    border-radius: 0.75rem;
+    border: 1px solid #c2c6d6;
+    background: #ffffff;
+    color: #131b2e;
+  }
+
+  .input-field::placeholder {
+    color: #727785;
+  }
+
+  .input-field:focus {
+    border-color: #0058be;
+    box-shadow: 0 0 0 3px rgba(0, 88, 190, 0.15);
+  }
+
+  .nav-item {
+    @apply flex items-center gap-3 px-3 py-2.5 transition-colors;
+    border-radius: 1rem;
+    color: #424754;
+  }
+
+  .nav-item:hover {
+    background: #e2e7ff;
+    color: #131b2e;
+  }
+
+  .nav-item-active,
+  .nav-item-active:hover {
+    background: #2170e4;
+    color: #fefcff;
+    font-weight: 500;
+  }
+
+  .status-chip {
+    @apply inline-flex items-center px-2.5 py-1 text-[11px] font-semibold capitalize;
+    border-radius: 9999px;
+  }
+
+  .status-ready {
+    @apply status-chip;
+    background: rgba(16, 185, 129, 0.12);
+    color: #059669;
+  }
+
+  .status-running {
+    @apply status-chip;
+    background: rgba(245, 158, 11, 0.12);
+    color: #d97706;
+  }
+
+  .status-completed {
+    @apply status-chip;
+    background: #eaedff;
+    color: #424754;
+  }
+
+  .status-failed {
+    @apply status-chip;
+    background: #ffdad6;
+    color: #ba1a1a;
+  }
+
+  .field-badge {
+    @apply ml-2 inline-flex items-center rounded-full px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide;
+  }
+
+  .field-badge-review {
+    @apply field-badge;
+    background: rgba(245, 158, 11, 0.12);
+    color: #d97706;
+  }
+
+  .field-badge-inferred {
+    @apply field-badge;
+    background: #eaedff;
+    color: #424754;
+  }
+
+  .field-badge-confirmed {
+    @apply field-badge;
+    background: rgba(16, 185, 129, 0.12);
+    color: #059669;
+  }
+}
